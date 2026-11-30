@@ -1,0 +1,9 @@
+[project]
+site_name = "Thomas Aglassinger's Website"
+site_url = "https://www.roskakori.at/"
+docs_dir = "docs"
+
+[project.markdown_extensions]
+pymdownx.highlight = {}
+pymdownx.superfences = {}
+pymdownx.inlinehilite = {}

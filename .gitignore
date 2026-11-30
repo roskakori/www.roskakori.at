@@ -3,4 +3,6 @@
 /.idea
 /cache
 /output
+/site
+/.cache
 *.iml
